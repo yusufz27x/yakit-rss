@@ -11571,6 +11571,16 @@
   },
   "news_items": [
     {
+      "id": "news:b99de2f3166d1c40",
+      "title": "[Haber] Motorine büyük zam! 90 lirayı aşacak",
+      "link": "https://www.dunya.com/ekonomi/motorine-buyuk-zam-90-lirayi-asacak-haberi-851545",
+      "description": "<p><strong>Motorine büyük zam! 90 lirayı aşacak</strong></p><p>Kaynak: Dünya · 19.12.2026 10:27</p><p><a href=\"https://www.dunya.com/ekonomi/motorine-buyuk-zam-90-lirayi-asacak-haberi-851545\">Haberi oku</a></p><p><small>Bu bir haber başlığıdır; fiyat değişikliği kesinleşmemiş veya iptal edilmiş olabilir. Kesinleşen fiyatlar Petrol Ofisi tablosundan ayrıca yayımlanır.</small></p>",
+      "published": "2026-12-19T10:27:00+03:00",
+      "category": "Haber",
+      "source": "Dünya",
+      "source_url": "https://www.dunya.com/rss"
+    },
+    {
       "id": "news:8acbf7bea752dca4",
       "title": "[Haber] ÖTV arttı, akaryakıt indirimi iptal",
       "link": "https://www.enerjigunlugu.net/otv-artti-akaryakit-indirimi-iptal-71002h.htm",
@@ -11917,7 +11927,8 @@
     "benzin|zam|2026-12-10|confirmed": "2026-12-10T21:30:00+03:00",
     "benzin|zam|2026-12-11|confirmed": "2026-12-11T08:26:41+03:00",
     "benzin|indirim|2026-12-15|expected": "2026-12-15T09:02:00+03:00",
-    "akaryakit|indirim|2026-12-15|iptal": "2026-12-15T23:56:00+03:00"
+    "akaryakit|indirim|2026-12-15|iptal": "2026-12-15T23:56:00+03:00",
+    "motorin|zam|2026-12-19|other": "2026-12-19T10:27:00+03:00"
   },
   "prediction_items": {
     "ADANA|motorin|2026-12-06|indirim|4.5": "2026-12-06T00:11:12.218565+03:00",
@@ -14908,5 +14919,5 @@
     "TUNCELI|motorin|2026-12-19|zam|1.5": "2026-12-19T08:37:14.581627+03:00",
     "VAN|motorin|2026-12-19|zam|1.5": "2026-12-19T08:37:14.581627+03:00"
   },
-  "updated_at": "2026-12-19T08:37:14.581627+03:00"
+  "updated_at": "2026-12-19T14:40:02.676074+03:00"
 }
