@@ -11571,6 +11571,16 @@
   },
   "news_items": [
     {
+      "id": "news:71a9a721e2e7c4dd",
+      "title": "[Haber] Motorin fiyatına 3.15 TL zam",
+      "link": "https://www.enerjigunlugu.net/motorin-fiyatina-3-15-tl-zam-71071h.htm",
+      "description": "<p><strong>Motorin fiyatına 3.15 TL zam</strong></p><p>Kaynak: Enerji Günlüğü · 21.12.2026 18:43</p><p><a href=\"https://www.enerjigunlugu.net/motorin-fiyatina-3-15-tl-zam-71071h.htm\">Haberi oku</a></p><p><small>Bu bir haber başlığıdır; fiyat değişikliği kesinleşmemiş veya iptal edilmiş olabilir. Kesinleşen fiyatlar Petrol Ofisi tablosundan ayrıca yayımlanır.</small></p>",
+      "published": "2026-12-21T18:43:00+03:00",
+      "category": "Haber",
+      "source": "Enerji Günlüğü",
+      "source_url": "https://www.enerjigunlugu.net/rss/"
+    },
+    {
       "id": "news:b99de2f3166d1c40",
       "title": "[Haber] Motorine büyük zam! 90 lirayı aşacak",
       "link": "https://www.dunya.com/ekonomi/motorine-buyuk-zam-90-lirayi-asacak-haberi-851545",
@@ -11925,7 +11935,8 @@
     "benzin|zam|2026-12-11|confirmed": "2026-12-11T08:26:41+03:00",
     "benzin|indirim|2026-12-15|expected": "2026-12-15T09:02:00+03:00",
     "akaryakit|indirim|2026-12-15|iptal": "2026-12-15T23:56:00+03:00",
-    "motorin|zam|2026-12-19|other": "2026-12-19T10:27:00+03:00"
+    "motorin|zam|2026-12-19|other": "2026-12-19T10:27:00+03:00",
+    "motorin|zam|2026-12-21|other": "2026-12-21T18:43:00+03:00"
   },
   "prediction_items": {
     "AFYON|benzin|2026-12-08|indirim|0.5": "2026-12-08T03:41:37.361765+03:00",
@@ -14860,5 +14871,5 @@
     "ZONGULDAK|benzin|2026-12-21|zam|0.5": "2026-12-21T04:53:56.669900+03:00",
     "ZONGULDAK|motorin|2026-12-21|zam|0.5": "2026-12-21T04:53:56.669900+03:00"
   },
-  "updated_at": "2026-12-21T11:34:11.166529+03:00"
+  "updated_at": "2026-12-21T21:43:14.646375+03:00"
 }
