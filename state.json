@@ -11571,6 +11571,26 @@
   },
   "news_items": [
     {
+      "id": "news:1e245b4fa4d010f0",
+      "title": "[Haber] Akaryakıta zam geldi: Tabela bir kez daha değişti",
+      "link": "https://www.dunya.com/ekonomi/akaryakita-zam-geldi-tabela-bir-kez-daha-degisti-haberi-852056",
+      "description": "<p><strong>Akaryakıta zam geldi: Tabela bir kez daha değişti</strong></p><p>Kaynak: Dünya · 24.12.2026 09:00</p><p><a href=\"https://www.dunya.com/ekonomi/akaryakita-zam-geldi-tabela-bir-kez-daha-degisti-haberi-852056\">Haberi oku</a></p><p><small>Bu bir haber başlığıdır; fiyat değişikliği kesinleşmemiş veya iptal edilmiş olabilir. Kesinleşen fiyatlar Petrol Ofisi tablosundan ayrıca yayımlanır.</small></p>",
+      "published": "2026-12-24T09:00:00+03:00",
+      "category": "Haber",
+      "source": "Dünya",
+      "source_url": "https://www.dunya.com/rss"
+    },
+    {
+      "id": "news:059bffe49ebfc3b4",
+      "title": "[Haber] Benzine zam yapıldı",
+      "link": "https://www.bloomberght.com/benzine-zam-yapildi-3798695",
+      "description": "<p><strong>Benzine zam yapıldı</strong></p><p>Kaynak: Bloomberg HT · 24.12.2026 08:39</p><p><a href=\"https://www.bloomberght.com/benzine-zam-yapildi-3798695\">Haberi oku</a></p><p><small>Bu bir haber başlığıdır; fiyat değişikliği kesinleşmemiş veya iptal edilmiş olabilir. Kesinleşen fiyatlar Petrol Ofisi tablosundan ayrıca yayımlanır.</small></p>",
+      "published": "2026-12-24T08:39:50+03:00",
+      "category": "Haber",
+      "source": "Bloomberg HT",
+      "source_url": "https://www.bloomberght.com/rss"
+    },
+    {
       "id": "news:23fc226aea6b3bd0",
       "title": "[Haber] Benzin 2.3 TL zam görecek",
       "link": "https://www.enerjigunlugu.net/benzin-2-3-tl-zam-gorecek-71101h.htm",
@@ -11957,7 +11977,9 @@
     "motorin|zam|2026-12-19|other": "2026-12-19T10:27:00+03:00",
     "motorin|zam|2026-12-21|other": "2026-12-21T18:43:00+03:00",
     "motorin|zam|2026-12-22|confirmed": "2026-12-22T09:39:49+03:00",
-    "benzin|zam|2026-12-23|other": "2026-12-23T11:10:00+03:00"
+    "benzin|zam|2026-12-23|other": "2026-12-23T11:10:00+03:00",
+    "akaryakit|zam|2026-12-24|confirmed": "2026-12-24T09:00:00+03:00",
+    "benzin|zam|2026-12-24|confirmed": "2026-12-24T08:39:50+03:00"
   },
   "prediction_items": {
     "ADANA|motorin|2026-12-10|zam|0.5": "2026-12-10T14:27:32.467395+03:00",
@@ -15121,5 +15143,5 @@
     "YOZGAT|motorin|2026-12-24|zam|0.5": "2026-12-24T04:43:32.086115+03:00",
     "ZONGULDAK|motorin|2026-12-24|indirim|1.0": "2026-12-24T04:43:32.086115+03:00"
   },
-  "updated_at": "2026-12-24T04:43:32.086115+03:00"
+  "updated_at": "2026-12-24T11:28:11.389749+03:00"
 }
