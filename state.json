@@ -1566,6 +1566,16 @@
   "city_items": {
     "ISTANBUL (AVRUPA)": [
       {
+        "id": "prediction:2fffbb64b9f6affd",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 84,69 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 89,20 TL → Tahmini: 84,69 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
+      {
         "id": "prediction:41979f6d3d8cd326",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 76,65 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
@@ -1674,19 +1684,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:ee6b37ef69f8a5b5",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 86,23 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 89,20 TL → Tahmini: 86,23 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "ADANA": [
+      {
+        "id": "prediction:aa027f8ae3460a6d",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,59 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,10 TL → Tahmini: 86,59 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:36d444ab4d862845",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,45 TL)",
@@ -1796,19 +1806,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:27099f6f14c5bdb1",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,13 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,10 TL → Tahmini: 88,13 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "ADIYAMAN": [
+      {
+        "id": "prediction:05815f38aa0ac492",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,99 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,50 TL → Tahmini: 86,99 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:dc37d9437f313776",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,85 TL)",
@@ -1918,19 +1928,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:25ab42ab59bd0c26",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,53 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,50 TL → Tahmini: 88,53 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "AFYON": [
+      {
+        "id": "prediction:05469408de605c2e",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,99 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,50 TL → Tahmini: 86,99 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:e9f3297db8553a70",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,75 TL)",
@@ -2040,19 +2050,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:a8a03182bba0dcd5",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,53 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,50 TL → Tahmini: 88,53 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "AGRI": [
+      {
+        "id": "prediction:e7cfdc0055acd13d",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 87,39 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,90 TL → Tahmini: 87,39 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:ff64df9c61bab98d",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 79,25 TL)",
@@ -2162,19 +2172,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:c8a9678a9da39409",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,93 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,90 TL → Tahmini: 88,93 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "AKSARAY": [
+      {
+        "id": "prediction:123db34ca0174eae",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,69 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,20 TL → Tahmini: 86,69 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:eb2557ff33ee2b65",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,55 TL)",
@@ -2284,19 +2294,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:3fa9cd7548365ab5",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,23 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,20 TL → Tahmini: 88,23 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "AMASYA": [
+      {
+        "id": "prediction:d0853d45bddd44a2",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,39 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,90 TL → Tahmini: 86,39 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:f531d31f502ce5f8",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,25 TL)",
@@ -2406,19 +2416,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:9d63508579e01d97",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,93 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,90 TL → Tahmini: 87,93 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "ANKARA": [
+      {
+        "id": "prediction:78b77daceb3675b7",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 85,79 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,30 TL → Tahmini: 85,79 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:58a3538742f46ce1",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 77,65 TL)",
@@ -2528,19 +2538,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:c2f1c7bc5d316220",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,33 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,30 TL → Tahmini: 87,33 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "ANTALYA": [
+      {
+        "id": "prediction:07e1433951bd42ce",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 87,09 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,60 TL → Tahmini: 87,09 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:b3c1044a49ba4b4a",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,85 TL)",
@@ -2650,19 +2660,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:baf733000bba76a7",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,63 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,60 TL → Tahmini: 88,63 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "ARDAHAN": [
+      {
+        "id": "prediction:58f1861abdf4038e",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,89 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,40 TL → Tahmini: 86,89 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:235c65c4b14aa972",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,75 TL)",
@@ -2772,19 +2782,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:9ea861eb9b8b5bd9",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,43 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,40 TL → Tahmini: 88,43 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "ARTVIN": [
+      {
+        "id": "prediction:d7e3c8f05d4acc02",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,69 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,20 TL → Tahmini: 86,69 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:47acd34d5d2d5e2b",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,55 TL)",
@@ -2894,19 +2904,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:dfe1ff632335419d",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,23 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,20 TL → Tahmini: 88,23 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "AYDIN": [
+      {
+        "id": "prediction:0a379b6e5ba2fcf2",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,29 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,80 TL → Tahmini: 86,29 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:ec5d7720f5f38c5b",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,15 TL)",
@@ -3016,19 +3026,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:28b5936cab0036bb",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,83 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,80 TL → Tahmini: 87,83 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "BALIKESIR": [
+      {
+        "id": "prediction:a2d3dc313c2b0b91",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,39 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,90 TL → Tahmini: 86,39 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:a14471b62c973168",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,25 TL)",
@@ -3138,19 +3148,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:f658d21cbc3cc6de",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,93 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,90 TL → Tahmini: 87,93 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "BARTIN": [
+      {
+        "id": "prediction:abfa93ce5f6093d9",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 85,99 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,50 TL → Tahmini: 85,99 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:46cf1d5ba9f92717",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,05 TL)",
@@ -3260,19 +3270,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:76141fc33a266459",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,53 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,50 TL → Tahmini: 87,53 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "BATMAN": [
+      {
+        "id": "prediction:50d420a8d56740e8",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 87,39 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,90 TL → Tahmini: 87,39 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:d3b88c1d25783a8d",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 79,15 TL)",
@@ -3382,19 +3392,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:88ce0b44f0a38599",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,93 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,90 TL → Tahmini: 88,93 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "BAYBURT": [
+      {
+        "id": "prediction:b43e1e266349f704",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,69 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,20 TL → Tahmini: 86,69 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:f055bd6b9fb729c3",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,55 TL)",
@@ -3504,19 +3514,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:b81a60bb75fd38f8",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,23 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,20 TL → Tahmini: 88,23 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "BILECIK": [
+      {
+        "id": "prediction:831fb500a2d44834",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 85,59 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,10 TL → Tahmini: 85,59 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:ac4400a2be4c0d88",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 77,65 TL)",
@@ -3626,19 +3636,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:f8bb59cdebf54736",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,13 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,10 TL → Tahmini: 87,13 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "BINGOL": [
+      {
+        "id": "prediction:2c4b93e06d3647a0",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 87,49 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 92,00 TL → Tahmini: 87,49 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:99b4e1b7d2a9640b",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 79,25 TL)",
@@ -3748,19 +3758,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:4cbd9247d55e7b8d",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 89,03 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 92,00 TL → Tahmini: 89,03 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "BITLIS": [
+      {
+        "id": "prediction:d12523d51d17a7d5",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 87,49 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 92,00 TL → Tahmini: 87,49 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:27829330598f0aea",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 79,35 TL)",
@@ -3866,16 +3876,6 @@
         "title": "[Tahmin] Benzin · -0,76 TL indirim yönünde (tahmini 79,34 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
         "description": "<p><strong>Benzin</strong> için piyasa bazlı tahmin: <strong>-0,76 TL</strong> (indirim yönünde).</p><p>Güncel: 80,10 TL → Tahmini: 79,34 TL</p><p>Baz maliyet: 33,71 TL/L (24.12.2026 00:13)<br>Güncel maliyet: 33,07 TL/L<br>Kaynak: RBOB vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:592fea5f44d4c7db",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 89,03 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 92,00 TL → Tahmini: 89,03 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
         "published": "2026-12-27T02:27:01.872073+03:00",
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
@@ -4006,6 +4006,16 @@
     ],
     "BURDUR": [
       {
+        "id": "prediction:e38016b947d6f46c",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,99 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,50 TL → Tahmini: 86,99 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
+      {
         "id": "prediction:119fb54f3f32140c",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,75 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
@@ -4114,19 +4124,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:938eaa13d4799026",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,53 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,50 TL → Tahmini: 88,53 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "BURSA": [
+      {
+        "id": "prediction:dce082df68bfa8ab",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 85,69 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,20 TL → Tahmini: 85,69 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:d16bc7e93de1197e",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 77,75 TL)",
@@ -4236,19 +4246,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:b51f94b5495acdab",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,23 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,20 TL → Tahmini: 87,23 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "CANAKKALE": [
+      {
+        "id": "prediction:2b8bf897f0954ff4",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,39 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,90 TL → Tahmini: 86,39 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:5de8ccfaee1758d8",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,25 TL)",
@@ -4358,19 +4368,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:e33391cc96f31daa",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,93 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,90 TL → Tahmini: 87,93 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "CANKIRI": [
+      {
+        "id": "prediction:ae12091246629280",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,19 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,70 TL → Tahmini: 86,19 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:8958dc4e86c58ec1",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,05 TL)",
@@ -4476,16 +4486,6 @@
         "title": "[Tahmin] Benzin · -0,76 TL indirim yönünde (tahmini 78,04 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
         "description": "<p><strong>Benzin</strong> için piyasa bazlı tahmin: <strong>-0,76 TL</strong> (indirim yönünde).</p><p>Güncel: 78,80 TL → Tahmini: 78,04 TL</p><p>Baz maliyet: 33,71 TL/L (24.12.2026 00:13)<br>Güncel maliyet: 33,07 TL/L<br>Kaynak: RBOB vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:659d4038bb8c2d8b",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,73 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,70 TL → Tahmini: 87,73 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
         "published": "2026-12-27T02:27:01.872073+03:00",
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
@@ -4616,6 +4616,16 @@
     ],
     "DENIZLI": [
       {
+        "id": "prediction:2f256ce560841299",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,59 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,10 TL → Tahmini: 86,59 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
+      {
         "id": "prediction:f3bb56fee5be559b",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,45 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
@@ -4724,19 +4734,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:2ad5c6167d08841b",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,13 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,10 TL → Tahmini: 88,13 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "DIYARBAKIR": [
+      {
+        "id": "prediction:b49f3d1c63b130dd",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 87,39 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,90 TL → Tahmini: 87,39 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:ae6f661e864f5230",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 79,15 TL)",
@@ -4846,19 +4856,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:219c5c9807a425a6",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,93 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,90 TL → Tahmini: 88,93 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "DUZCE": [
+      {
+        "id": "prediction:2bb05b641d7903a2",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 85,49 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,00 TL → Tahmini: 85,49 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:f17e54d29ba31edd",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 77,55 TL)",
@@ -4968,19 +4978,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:06325f1382dccfd9",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,03 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,00 TL → Tahmini: 87,03 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "EDIRNE": [
+      {
+        "id": "prediction:941716f58c96ef48",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 85,89 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,40 TL → Tahmini: 85,89 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:7bd6a89c84860ded",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 77,75 TL)",
@@ -5086,16 +5096,6 @@
         "title": "[Tahmin] Benzin · -0,76 TL indirim yönünde (tahmini 77,74 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
         "description": "<p><strong>Benzin</strong> için piyasa bazlı tahmin: <strong>-0,76 TL</strong> (indirim yönünde).</p><p>Güncel: 78,50 TL → Tahmini: 77,74 TL</p><p>Baz maliyet: 33,71 TL/L (24.12.2026 00:13)<br>Güncel maliyet: 33,07 TL/L<br>Kaynak: RBOB vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:91b6af1032319b8c",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,43 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,40 TL → Tahmini: 87,43 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
         "published": "2026-12-27T02:27:01.872073+03:00",
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
@@ -5226,6 +5226,16 @@
     ],
     "ERZINCAN": [
       {
+        "id": "prediction:0ffb903ee3f691db",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,79 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,30 TL → Tahmini: 86,79 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
+      {
         "id": "prediction:66644c7df74766ea",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,65 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
@@ -5330,16 +5340,6 @@
         "title": "[Tahmin] Benzin · -0,76 TL indirim yönünde (tahmini 78,64 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
         "description": "<p><strong>Benzin</strong> için piyasa bazlı tahmin: <strong>-0,76 TL</strong> (indirim yönünde).</p><p>Güncel: 79,40 TL → Tahmini: 78,64 TL</p><p>Baz maliyet: 33,71 TL/L (24.12.2026 00:13)<br>Güncel maliyet: 33,07 TL/L<br>Kaynak: RBOB vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:6d71d4fddebe8c86",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,33 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,30 TL → Tahmini: 88,33 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
         "published": "2026-12-27T02:27:01.872073+03:00",
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
@@ -5470,6 +5470,16 @@
     ],
     "ESKISEHIR": [
       {
+        "id": "prediction:989ce7c5f3260648",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 85,79 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,30 TL → Tahmini: 85,79 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
+      {
         "id": "prediction:2236514cb044ea6f",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 77,85 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
@@ -5578,19 +5588,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:3661173164746065",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,33 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,30 TL → Tahmini: 87,33 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "GAZIANTEP": [
+      {
+        "id": "prediction:a25b1d8838303ff6",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,69 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,20 TL → Tahmini: 86,69 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:45c4a1eeacc693d9",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,55 TL)",
@@ -5700,19 +5710,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:36ed4e38981b4212",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,23 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,20 TL → Tahmini: 88,23 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "GIRESUN": [
+      {
+        "id": "prediction:19a8c17195c4f5e6",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,59 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,10 TL → Tahmini: 86,59 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:f4322dd4192591c1",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,45 TL)",
@@ -5822,19 +5832,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:4486417a0b3fda5d",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,13 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,10 TL → Tahmini: 88,13 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "GUMUSHANE": [
+      {
+        "id": "prediction:adf22df57aa11354",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,49 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,00 TL → Tahmini: 86,49 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:3a7dbd5f1ec6c31e",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,35 TL)",
@@ -5944,19 +5954,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:be7aebdc4aaa2d82",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,03 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,00 TL → Tahmini: 88,03 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "HAKKARI": [
+      {
+        "id": "prediction:76e3dcc47999bd12",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 87,49 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 92,00 TL → Tahmini: 87,49 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:fc8b9f527e11fa3c",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 79,35 TL)",
@@ -6066,19 +6076,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:73eb34ebd05b647a",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 89,03 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 92,00 TL → Tahmini: 89,03 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "HATAY": [
+      {
+        "id": "prediction:c83e6a580aa88bc6",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,49 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,00 TL → Tahmini: 86,49 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:21617d6a1d4e7895",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,35 TL)",
@@ -6188,19 +6198,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:d665cf0df3d34e8f",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,03 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,00 TL → Tahmini: 88,03 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "IGDIR": [
+      {
+        "id": "prediction:7417f0821f335fd4",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 87,39 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,90 TL → Tahmini: 87,39 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:b4c3eb021915350e",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 79,25 TL)",
@@ -6310,19 +6320,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:c143194a71a26aaa",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,93 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,90 TL → Tahmini: 88,93 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "ISPARTA": [
+      {
+        "id": "prediction:74819cdc8178f775",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,99 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,50 TL → Tahmini: 86,99 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:7d2b8fe9545dac6f",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,75 TL)",
@@ -6428,16 +6438,6 @@
         "title": "[Tahmin] Benzin · -0,76 TL indirim yönünde (tahmini 78,74 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
         "description": "<p><strong>Benzin</strong> için piyasa bazlı tahmin: <strong>-0,76 TL</strong> (indirim yönünde).</p><p>Güncel: 79,50 TL → Tahmini: 78,74 TL</p><p>Baz maliyet: 33,71 TL/L (24.12.2026 00:13)<br>Güncel maliyet: 33,07 TL/L<br>Kaynak: RBOB vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:bbcd799300571f0e",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,53 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,50 TL → Tahmini: 88,53 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
         "published": "2026-12-27T02:27:01.872073+03:00",
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
@@ -6690,6 +6690,16 @@
     ],
     "KAHRAMANMARAS": [
       {
+        "id": "prediction:e6b509da64e6abb1",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,79 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,30 TL → Tahmini: 86,79 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
+      {
         "id": "prediction:30d6b52b2197d8c3",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,65 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
@@ -6798,19 +6808,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:567235cf17237240",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,33 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,30 TL → Tahmini: 88,33 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "KARABUK": [
+      {
+        "id": "prediction:f01d179bf0bd0026",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 85,99 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,50 TL → Tahmini: 85,99 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:fc71041e11d78beb",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,05 TL)",
@@ -6920,19 +6930,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:68edd6f3f0cfacd2",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,53 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,50 TL → Tahmini: 87,53 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "KARAMAN": [
+      {
+        "id": "prediction:d5e9e39aa3b52d57",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,69 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,20 TL → Tahmini: 86,69 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:1eda1f64eb542a5f",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,55 TL)",
@@ -7042,19 +7052,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:814b741258c93c2a",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,23 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,20 TL → Tahmini: 88,23 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "KARS": [
+      {
+        "id": "prediction:1be2a353f060e7cf",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,89 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,40 TL → Tahmini: 86,89 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:6ca216981b90f233",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,75 TL)",
@@ -7164,19 +7174,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:0f10078c6832a01e",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,43 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,40 TL → Tahmini: 88,43 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "KASTAMONU": [
+      {
+        "id": "prediction:e87a624c25b510ea",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,49 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,00 TL → Tahmini: 86,49 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:888b1fd18c9c8ec0",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,35 TL)",
@@ -7286,19 +7296,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:7e4736388b5f2d62",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,03 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,00 TL → Tahmini: 88,03 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "KAYSERI": [
+      {
+        "id": "prediction:0468cec6f7e533fb",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,79 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,30 TL → Tahmini: 86,79 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:e516f9ebdde4ebbf",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,65 TL)",
@@ -7408,19 +7418,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:0028e8f4f6682459",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,33 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,30 TL → Tahmini: 88,33 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "KILIS": [
+      {
+        "id": "prediction:acffcca66a2d4e02",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,49 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,00 TL → Tahmini: 86,49 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:5d93c40c6e995d3d",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,35 TL)",
@@ -7530,19 +7540,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:a96efd067c4717ca",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,03 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,00 TL → Tahmini: 88,03 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "KIRIKKALE": [
+      {
+        "id": "prediction:16dda6d42fc6e062",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,09 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,60 TL → Tahmini: 86,09 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:6863fab3941b6435",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 77,95 TL)",
@@ -7652,19 +7662,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:1cad31f5e88e349f",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,63 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,60 TL → Tahmini: 87,63 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "KIRKLARELI": [
+      {
+        "id": "prediction:a719da86a2c89f8b",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 85,89 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,40 TL → Tahmini: 85,89 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:48c922f9cd9c9b37",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 77,75 TL)",
@@ -7774,19 +7784,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:7051f49874939df7",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,43 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,40 TL → Tahmini: 87,43 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "KIRSEHIR": [
+      {
+        "id": "prediction:bcf3fe288d41278a",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,09 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,60 TL → Tahmini: 86,09 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:aa6e076834c09e95",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 77,95 TL)",
@@ -7896,19 +7906,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:a6a3c8373f6bc8b5",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,63 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,60 TL → Tahmini: 87,63 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "KOCAELI": [
+      {
+        "id": "prediction:37c148c882ff93f5",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 84,99 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 89,50 TL → Tahmini: 84,99 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:06a09c2df4cdca4b",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 77,05 TL)",
@@ -8018,19 +8028,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:0089ad5546cbb884",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 86,53 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 89,50 TL → Tahmini: 86,53 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "KONYA": [
+      {
+        "id": "prediction:3cbbc6ab0f445449",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,89 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,40 TL → Tahmini: 86,89 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:958740c02a0c0389",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,65 TL)",
@@ -8140,19 +8150,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:43aac90c6d569f95",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,43 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,40 TL → Tahmini: 88,43 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "KUTAHYA": [
+      {
+        "id": "prediction:534d587231f40680",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,49 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,00 TL → Tahmini: 86,49 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:1d7e9d09de29dc75",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,55 TL)",
@@ -8258,16 +8268,6 @@
         "title": "[Tahmin] Benzin · -0,76 TL indirim yönünde (tahmini 78,54 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
         "description": "<p><strong>Benzin</strong> için piyasa bazlı tahmin: <strong>-0,76 TL</strong> (indirim yönünde).</p><p>Güncel: 79,30 TL → Tahmini: 78,54 TL</p><p>Baz maliyet: 33,71 TL/L (24.12.2026 00:13)<br>Güncel maliyet: 33,07 TL/L<br>Kaynak: RBOB vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:ffaa605e3dc8ceb6",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,03 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,00 TL → Tahmini: 88,03 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
         "published": "2026-12-27T02:27:01.872073+03:00",
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
@@ -8520,6 +8520,16 @@
     ],
     "MARDIN": [
       {
+        "id": "prediction:f471ceac43cfa0b4",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 87,39 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,90 TL → Tahmini: 87,39 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
+      {
         "id": "prediction:71d327e67e65f32b",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 79,15 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
@@ -8628,19 +8638,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:3c6cde393f8ea0c8",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,93 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,90 TL → Tahmini: 88,93 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "MERSIN": [
+      {
+        "id": "prediction:c72b88d6c410f780",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,59 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,10 TL → Tahmini: 86,59 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:7a09b55b1719080a",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,45 TL)",
@@ -8750,19 +8760,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:11afca1d116e55c4",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,13 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,10 TL → Tahmini: 88,13 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "MUGLA": [
+      {
+        "id": "prediction:302ab11e819aef15",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,59 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,10 TL → Tahmini: 86,59 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:572d8de7d2509612",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,45 TL)",
@@ -8868,16 +8878,6 @@
         "title": "[Tahmin] Benzin · -0,76 TL indirim yönünde (tahmini 78,44 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
         "description": "<p><strong>Benzin</strong> için piyasa bazlı tahmin: <strong>-0,76 TL</strong> (indirim yönünde).</p><p>Güncel: 79,20 TL → Tahmini: 78,44 TL</p><p>Baz maliyet: 33,71 TL/L (24.12.2026 00:13)<br>Güncel maliyet: 33,07 TL/L<br>Kaynak: RBOB vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:35a2fb8e5f8a5242",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,13 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,10 TL → Tahmini: 88,13 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
         "published": "2026-12-27T02:27:01.872073+03:00",
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
@@ -9008,6 +9008,16 @@
     ],
     "NEVSEHIR": [
       {
+        "id": "prediction:3ff217cc6f38c0b5",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,69 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,20 TL → Tahmini: 86,69 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
+      {
         "id": "prediction:889664cc4ba979d3",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,55 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
@@ -9116,19 +9126,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:2a4d481f81b4bad8",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,23 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,20 TL → Tahmini: 88,23 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "NIGDE": [
+      {
+        "id": "prediction:43188aa8fc8ea2f1",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,59 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,10 TL → Tahmini: 86,59 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:e6e9283e2b6a2001",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,45 TL)",
@@ -9238,19 +9248,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:53380335c3bdc77d",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,13 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,10 TL → Tahmini: 88,13 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "ORDU": [
+      {
+        "id": "prediction:1356b7fc57ed09f5",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,39 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,90 TL → Tahmini: 86,39 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:bb035a4b6974e3d1",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,25 TL)",
@@ -9360,19 +9370,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:be30ad2e863d5e88",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,93 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,90 TL → Tahmini: 87,93 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "OSMANIYE": [
+      {
+        "id": "prediction:48494ca8ea035e32",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,49 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,00 TL → Tahmini: 86,49 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:5dc2184728cb646b",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,35 TL)",
@@ -9482,19 +9492,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:4e8c4e87bae7a436",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,03 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,00 TL → Tahmini: 88,03 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "RIZE": [
+      {
+        "id": "prediction:f5fc70e208eed49f",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,49 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,00 TL → Tahmini: 86,49 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:987e9dabc17a82d8",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,35 TL)",
@@ -9604,19 +9614,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:98dbc19e41c050dd",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,03 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,00 TL → Tahmini: 88,03 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "SAKARYA": [
+      {
+        "id": "prediction:25b9a660f468d2d6",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 85,29 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 89,80 TL → Tahmini: 85,29 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:3dbc48d3144d11a2",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 77,35 TL)",
@@ -9726,19 +9736,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:befb626bfdc60612",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 86,83 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 89,80 TL → Tahmini: 86,83 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "SAMSUN": [
+      {
+        "id": "prediction:19af087370233e54",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,39 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,90 TL → Tahmini: 86,39 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:958441ab8d8d9c17",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,25 TL)",
@@ -9848,19 +9858,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:66a98b1c7907ac81",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,93 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,90 TL → Tahmini: 87,93 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "SANLIURFA": [
+      {
+        "id": "prediction:c3760183d758d317",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,89 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,40 TL → Tahmini: 86,89 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:c7b3e3f6f625d539",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,75 TL)",
@@ -9970,19 +9980,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:fb9073f128a9b42a",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,43 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,40 TL → Tahmini: 88,43 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "SIIRT": [
+      {
+        "id": "prediction:b7b6f0b6501cdd84",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 87,39 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,90 TL → Tahmini: 87,39 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:b10e3994905bdcdf",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 79,15 TL)",
@@ -10092,19 +10102,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:2aa6729a62926bea",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,93 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,90 TL → Tahmini: 88,93 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "SINOP": [
+      {
+        "id": "prediction:19cac6be9e33a341",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,39 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,90 TL → Tahmini: 86,39 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:8626fe2e4e65f40d",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,25 TL)",
@@ -10214,19 +10224,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:768772b473257402",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,93 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,90 TL → Tahmini: 87,93 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "SIRNAK": [
+      {
+        "id": "prediction:4ae859bf591c93e6",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 87,49 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 92,00 TL → Tahmini: 87,49 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:488ad0733d9b1f35",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 79,25 TL)",
@@ -10336,19 +10346,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:0a556d28143087af",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 89,03 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 92,00 TL → Tahmini: 89,03 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "SIVAS": [
+      {
+        "id": "prediction:ffc6dbdc95f7884a",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,79 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,30 TL → Tahmini: 86,79 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:21bb3284a8c58561",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,65 TL)",
@@ -10458,19 +10468,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:10ae824f70c1b86b",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,33 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,30 TL → Tahmini: 88,33 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "TEKIRDAG": [
+      {
+        "id": "prediction:ad17d3fbd84f597f",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 85,49 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,00 TL → Tahmini: 85,49 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:441cda569bf64e9b",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 77,35 TL)",
@@ -10580,19 +10590,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:6c3f2798dc60657c",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,03 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,00 TL → Tahmini: 87,03 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "TOKAT": [
+      {
+        "id": "prediction:54e9db72dee46582",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,39 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,90 TL → Tahmini: 86,39 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:6aa6bb9384762a96",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,25 TL)",
@@ -10702,19 +10712,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:764b79efc99a9782",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,93 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,90 TL → Tahmini: 87,93 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "TRABZON": [
+      {
+        "id": "prediction:c0efb54da80a0e96",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,49 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,00 TL → Tahmini: 86,49 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:f656090ca8a30c60",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,35 TL)",
@@ -10824,19 +10834,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:ec5294528eccc3b7",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,03 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,00 TL → Tahmini: 88,03 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "TUNCELI": [
+      {
+        "id": "prediction:f1a4e90f640befa2",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 87,39 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,90 TL → Tahmini: 87,39 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:cf062dd5747f50a0",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 79,25 TL)",
@@ -10946,19 +10956,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:f50f2275a34f7d5c",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,93 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,90 TL → Tahmini: 88,93 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "USAK": [
+      {
+        "id": "prediction:c59bae1b4362d9b8",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 86,59 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,10 TL → Tahmini: 86,59 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:21af6ea25cc43874",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 78,45 TL)",
@@ -11068,19 +11078,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:073b61bcd8b55b95",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,13 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,10 TL → Tahmini: 88,13 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "VAN": [
+      {
+        "id": "prediction:b0f618ea19a071d8",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 87,39 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 91,90 TL → Tahmini: 87,39 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:b6d4f488362bbb2a",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 79,25 TL)",
@@ -11190,19 +11200,19 @@
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
         "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:d25c3b728a0e0c09",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 88,93 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 91,90 TL → Tahmini: 88,93 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
       }
     ],
     "YALOVA": [
+      {
+        "id": "prediction:db8983b21ca2b408",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 85,29 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 89,80 TL → Tahmini: 85,29 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
       {
         "id": "prediction:ccbf48db213cd4a6",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 77,35 TL)",
@@ -11308,16 +11318,6 @@
         "title": "[Tahmin] Benzin · -0,76 TL indirim yönünde (tahmini 77,34 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
         "description": "<p><strong>Benzin</strong> için piyasa bazlı tahmin: <strong>-0,76 TL</strong> (indirim yönünde).</p><p>Güncel: 78,10 TL → Tahmini: 77,34 TL</p><p>Baz maliyet: 33,71 TL/L (24.12.2026 00:13)<br>Güncel maliyet: 33,07 TL/L<br>Kaynak: RBOB vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:96109e61dca3f17a",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 86,83 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 89,80 TL → Tahmini: 86,83 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
         "published": "2026-12-27T02:27:01.872073+03:00",
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
@@ -11448,6 +11448,16 @@
     ],
     "ZONGULDAK": [
       {
+        "id": "prediction:3b22f4b6bcc669c0",
+        "title": "[Tahmin] Motorin · -4,51 TL indirim yönünde (tahmini 85,79 TL)",
+        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
+        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-4,51 TL</strong> (indirim yönünde).</p><p>Güncel: 90,30 TL → Tahmini: 85,79 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 42,05 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,70; Brent: 86,23 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
+        "published": "2026-12-30T10:01:35.136915+03:00",
+        "category": "Tahmin",
+        "source": "yakit-rss tahmin modeli",
+        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
+      },
+      {
         "id": "prediction:2bb9c3be65963eb9",
         "title": "[Tahmin] Benzin · -0,75 TL indirim yönünde (tahmini 77,85 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
@@ -11552,16 +11562,6 @@
         "title": "[Tahmin] Benzin · -0,76 TL indirim yönünde (tahmini 77,84 TL)",
         "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
         "description": "<p><strong>Benzin</strong> için piyasa bazlı tahmin: <strong>-0,76 TL</strong> (indirim yönünde).</p><p>Güncel: 78,60 TL → Tahmini: 77,84 TL</p><p>Baz maliyet: 33,71 TL/L (24.12.2026 00:13)<br>Güncel maliyet: 33,07 TL/L<br>Kaynak: RBOB vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
-        "published": "2026-12-27T02:27:01.872073+03:00",
-        "category": "Tahmin",
-        "source": "yakit-rss tahmin modeli",
-        "source_url": "https://www.petrolofisi.com.tr/en/fuels-prices"
-      },
-      {
-        "id": "prediction:4910e5823816891e",
-        "title": "[Tahmin] Motorin · -2,97 TL indirim yönünde (tahmini 87,33 TL)",
-        "link": "https://www.petrolofisi.com.tr/en/fuels-prices",
-        "description": "<p><strong>Motorin</strong> için piyasa bazlı tahmin: <strong>-2,97 TL</strong> (indirim yönünde).</p><p>Güncel: 90,30 TL → Tahmini: 87,33 TL</p><p>Baz maliyet: 45,81 TL/L (22.12.2026 04:13)<br>Güncel maliyet: 43,33 TL/L<br>Kaynak: ULSD vadeli; USD/TRY: 51,61; Brent: 87,94 $</p><p><small>Bu bir tahmindir; resmi fiyat değildir. Vergi, marj ve eşel değişiklikleri model dışıdır.</small></p>",
         "published": "2026-12-27T02:27:01.872073+03:00",
         "category": "Tahmin",
         "source": "yakit-rss tahmin modeli",
@@ -11980,170 +11980,6 @@
     "benzin|zam|2026-12-24|confirmed": "2026-12-24T08:39:50+03:00"
   },
   "prediction_items": {
-    "ADANA|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "ADANA|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "ADIYAMAN|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "ADIYAMAN|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "AFYON|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "AFYON|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "AGRI|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "AGRI|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "AKSARAY|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "AKSARAY|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "AMASYA|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "AMASYA|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "ANKARA|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "ANKARA|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "ANTALYA|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "ANTALYA|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "ARDAHAN|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "ARDAHAN|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "ARTVIN|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "ARTVIN|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "AYDIN|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "AYDIN|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "BALIKESIR|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "BALIKESIR|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "BARTIN|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "BARTIN|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "BATMAN|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "BATMAN|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "BAYBURT|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "BAYBURT|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "BILECIK|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "BILECIK|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "BINGOL|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "BINGOL|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "BITLIS|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "BITLIS|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "BOLU|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "BOLU|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "BURDUR|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "BURDUR|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "BURSA|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "BURSA|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "CANAKKALE|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "CANAKKALE|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "CANKIRI|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "CANKIRI|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "CORUM|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "CORUM|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "DENIZLI|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "DENIZLI|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "DIYARBAKIR|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "DIYARBAKIR|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "DUZCE|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "DUZCE|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "EDIRNE|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "EDIRNE|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "ELAZIG|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "ELAZIG|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "ERZINCAN|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "ERZINCAN|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "ERZURUM|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "ERZURUM|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "ESKISEHIR|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "ESKISEHIR|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "GAZIANTEP|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "GAZIANTEP|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "GIRESUN|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "GIRESUN|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "GUMUSHANE|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "GUMUSHANE|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "HAKKARI|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "HAKKARI|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "HATAY|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "HATAY|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "IGDIR|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "IGDIR|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "ISPARTA|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "ISPARTA|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "ISTANBUL (ANADOLU)|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "ISTANBUL (ANADOLU)|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "ISTANBUL (AVRUPA)|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "ISTANBUL (AVRUPA)|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "IZMIR|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "IZMIR|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "KAHRAMANMARAS|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "KAHRAMANMARAS|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "KARABUK|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "KARABUK|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "KARAMAN|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "KARAMAN|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "KARS|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "KARS|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "KASTAMONU|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "KASTAMONU|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "KAYSERI|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "KAYSERI|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "KILIS|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "KILIS|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "KIRIKKALE|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "KIRIKKALE|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "KIRKLARELI|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "KIRKLARELI|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "KIRSEHIR|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "KIRSEHIR|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "KOCAELI|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "KOCAELI|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "KONYA|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "KONYA|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "KUTAHYA|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "KUTAHYA|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "MALATYA|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "MALATYA|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "MANISA|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "MANISA|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "MARDIN|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "MARDIN|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "MERSIN|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "MERSIN|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "MUGLA|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "MUGLA|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "MUS|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "MUS|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "NEVSEHIR|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "NEVSEHIR|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "NIGDE|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "NIGDE|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "ORDU|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "ORDU|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "OSMANIYE|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "OSMANIYE|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "RIZE|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "RIZE|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "SAKARYA|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "SAKARYA|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "SAMSUN|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "SAMSUN|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "SANLIURFA|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "SANLIURFA|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "SIIRT|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "SIIRT|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "SINOP|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "SINOP|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "SIRNAK|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "SIRNAK|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "SIVAS|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "SIVAS|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "TEKIRDAG|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "TEKIRDAG|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "TOKAT|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "TOKAT|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "TRABZON|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "TRABZON|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "TUNCELI|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "TUNCELI|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "USAK|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "USAK|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "VAN|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "VAN|motorin|2026-12-16|indirim|2.5": "2026-12-16T05:32:38.425284+03:00",
-    "YALOVA|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "YALOVA|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "YOZGAT|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "YOZGAT|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
-    "ZONGULDAK|benzin|2026-12-16|indirim|2.0": "2026-12-16T05:32:38.425284+03:00",
-    "ZONGULDAK|motorin|2026-12-16|indirim|3.5": "2026-12-16T05:32:38.425284+03:00",
     "ADANA|benzin|2026-12-16|indirim|1.0": "2026-12-16T17:01:49.288050+03:00",
     "ADANA|motorin|2026-12-16|indirim|3.0": "2026-12-16T17:01:49.288050+03:00",
     "ADIYAMAN|benzin|2026-12-16|indirim|1.0": "2026-12-16T17:01:49.288050+03:00",
@@ -15699,7 +15535,79 @@
     "YOZGAT|benzin|2026-12-30|indirim|1.0": "2026-12-30T03:14:57.645404+03:00",
     "YOZGAT|motorin|2026-12-30|indirim|3.5": "2026-12-30T03:14:57.645404+03:00",
     "ZONGULDAK|benzin|2026-12-30|indirim|1.0": "2026-12-30T03:14:57.645404+03:00",
-    "ZONGULDAK|motorin|2026-12-30|indirim|4.5": "2026-12-30T03:14:57.645404+03:00"
+    "ZONGULDAK|motorin|2026-12-30|indirim|4.5": "2026-12-30T03:14:57.645404+03:00",
+    "ADANA|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "ADIYAMAN|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "AFYON|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "AGRI|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "AKSARAY|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "AMASYA|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "ANKARA|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "ANTALYA|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "ARDAHAN|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "ARTVIN|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "AYDIN|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "BALIKESIR|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "BARTIN|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "BATMAN|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "BAYBURT|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "BILECIK|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "BINGOL|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "BITLIS|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "BURDUR|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "BURSA|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "CANAKKALE|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "CANKIRI|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "DENIZLI|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "DIYARBAKIR|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "DUZCE|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "EDIRNE|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "ERZINCAN|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "ESKISEHIR|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "GAZIANTEP|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "GIRESUN|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "GUMUSHANE|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "HAKKARI|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "HATAY|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "IGDIR|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "ISPARTA|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "ISTANBUL (AVRUPA)|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "KAHRAMANMARAS|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "KARABUK|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "KARAMAN|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "KARS|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "KASTAMONU|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "KAYSERI|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "KILIS|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "KIRIKKALE|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "KIRKLARELI|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "KIRSEHIR|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "KOCAELI|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "KONYA|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "KUTAHYA|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "MARDIN|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "MERSIN|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "MUGLA|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "NEVSEHIR|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "NIGDE|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "ORDU|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "OSMANIYE|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "RIZE|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "SAKARYA|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "SAMSUN|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "SANLIURFA|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "SIIRT|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "SINOP|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "SIRNAK|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "SIVAS|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "TEKIRDAG|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "TOKAT|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "TRABZON|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "TUNCELI|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "USAK|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "VAN|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "YALOVA|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00",
+    "ZONGULDAK|motorin|2026-12-30|indirim|5.0": "2026-12-30T10:01:35.136915+03:00"
   },
-  "updated_at": "2026-12-30T03:14:57.645404+03:00"
+  "updated_at": "2026-12-30T10:01:35.136915+03:00"
 }
